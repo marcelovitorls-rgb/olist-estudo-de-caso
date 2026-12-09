@@ -1,0 +1,299 @@
+{
+  "name": "Olist",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "pt-BR",
+    "sourceQueryCulture": "pt-BR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Carteira",
+        "columns": [
+          {
+            "name": "Segmento",
+            "sourceColumn": "Segmento",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "c50dc510-fb75-53ee-bc8f-606e37e1aad9"
+          },
+          {
+            "name": "Recencia",
+            "sourceColumn": "Recencia",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "6d9533de-dc6a-5f77-bf95-16ffa205260a"
+          },
+          {
+            "name": "Clientes",
+            "sourceColumn": "Clientes",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "a20a3a62-6e43-57c8-a895-5f0a3716dade"
+          },
+          {
+            "name": "Pedidos",
+            "sourceColumn": "Pedidos",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "5998efc3-bcf1-53cd-a610-1acf71ab10d9"
+          },
+          {
+            "name": "Centavos",
+            "sourceColumn": "Centavos",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "0c7a5811-ccb7-5d01-9d3f-c402ed339c0f"
+          },
+          {
+            "name": "Recorrentes",
+            "sourceColumn": "Recorrentes",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "0179efad-aa38-5d18-a878-892aa884f5e8"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Carteira",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [Segmento = text, Recencia = text, Clientes = Int64.Type, Pedidos = Int64.Type, Centavos = Int64.Type, Recorrentes = Int64.Type], {{\"Campeões\", \"Até 90 dias\", 246, 543, 9114746, 246},",
+                "{\"Campeões\", \"Mais de 90 dias\", 737, 1602, 27542738, 737},",
+                "{\"Em desenvolvimento\", \"Até 90 dias\", 9060, 9060, 144238228, 0},",
+                "{\"Em desenvolvimento\", \"Mais de 90 dias\", 45105, 45105, 722728638, 0},",
+                "{\"Em risco\", \"Mais de 90 dias\", 14799, 15877, 454065581, 997},",
+                "{\"Hibernando\", \"Mais de 90 dias\", 22589, 22589, 164236401, 0},",
+                "{\"Leais\", \"Até 90 dias\", 53, 109, 518890, 53},",
+                "{\"Leais\", \"Mais de 90 dias\", 768, 1592, 19800955, 768}})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Valor pago",
+            "expression": "DIVIDE(SUM(Carteira[Centavos]), 100)",
+            "formatString": "\"R$\" #,##0.00"
+          },
+          {
+            "name": "Clientes únicos",
+            "expression": "SUM(Carteira[Clientes])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Pedidos pagos",
+            "expression": "SUM(Carteira[Pedidos])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Taxa de recompra",
+            "expression": "DIVIDE(SUM(Carteira[Recorrentes]), [Clientes únicos])",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Logistica",
+        "columns": [
+          {
+            "name": "Regiao",
+            "sourceColumn": "Regiao",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "1523bb2f-63fb-537c-8696-23f6ce39def3"
+          },
+          {
+            "name": "UF",
+            "sourceColumn": "UF",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "2a8ed6c9-3214-5aa9-92d6-6c7f33015057"
+          },
+          {
+            "name": "Faixa",
+            "sourceColumn": "Faixa",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "88f81c01-6755-529d-9600-791b6d440c39",
+            "sortByColumn": "Ordem"
+          },
+          {
+            "name": "Ordem",
+            "sourceColumn": "Ordem",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "8c2490da-ba52-589d-8791-30395a7aaee9"
+          },
+          {
+            "name": "Entregas",
+            "sourceColumn": "Entregas",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "cc4ab803-01c1-5ef2-b893-e488ad5d64fa"
+          },
+          {
+            "name": "Atrasadas",
+            "sourceColumn": "Atrasadas",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "bf8070b0-e00a-58fe-bfd8-20c9149a016e"
+          },
+          {
+            "name": "Avaliados",
+            "sourceColumn": "Avaliados",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "0cfcf26f-8781-5b61-af5a-a716ffd18ae4"
+          },
+          {
+            "name": "Pontos",
+            "sourceColumn": "Pontos",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "69db90a2-bd06-5586-83b1-5c572f94e106"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Logistica",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [Regiao = text, UF = text, Faixa = text, Ordem = Int64.Type, Entregas = Int64.Type, Atrasadas = Int64.Type, Avaliados = Int64.Type, Pontos = Int64.Type], {{\"Norte\", \"AC\", \"1–2 dias\", 1, 1, 1, 1, 3},",
+                "{\"Norte\", \"AC\", \"8+ dias\", 3, 2, 2, 2, 2},",
+                "{\"Norte\", \"AC\", \"No prazo\", 0, 77, 0, 77, 322},",
+                "{\"Nordeste\", \"AL\", \"1–2 dias\", 1, 8, 8, 8, 28},",
+                "{\"Nordeste\", \"AL\", \"3–7 dias\", 2, 37, 37, 35, 71},",
+                "{\"Nordeste\", \"AL\", \"8+ dias\", 3, 40, 40, 39, 76},",
+                "{\"Nordeste\", \"AL\", \"No prazo\", 0, 312, 0, 312, 1341},",
+                "{\"Norte\", \"AM\", \"1–2 dias\", 1, 1, 1, 1, 1},",
+                "{\"Norte\", \"AM\", \"3–7 dias\", 2, 1, 1, 1, 5},",
+                "{\"Norte\", \"AM\", \"8+ dias\", 3, 2, 2, 2, 2},",
+                "{\"Norte\", \"AM\", \"No prazo\", 0, 141, 0, 140, 603},",
+                "{\"Norte\", \"AP\", \"1–2 dias\", 1, 1, 1, 1, 4},",
+                "{\"Norte\", \"AP\", \"8+ dias\", 3, 1, 1, 1, 5},",
+                "{\"Norte\", \"AP\", \"No prazo\", 0, 65, 0, 64, 271},",
+                "{\"Nordeste\", \"BA\", \"1–2 dias\", 1, 63, 63, 62, 230},",
+                "{\"Nordeste\", \"BA\", \"3–7 dias\", 2, 146, 146, 140, 321},",
+                "{\"Nordeste\", \"BA\", \"8+ dias\", 3, 187, 187, 182, 352},",
+                "{\"Nordeste\", \"BA\", \"No prazo\", 0, 2860, 0, 2845, 11789},",
+                "{\"Nordeste\", \"CE\", \"1–2 dias\", 1, 25, 25, 25, 99},",
+                "{\"Nordeste\", \"CE\", \"3–7 dias\", 2, 38, 38, 38, 87},",
+                "{\"Nordeste\", \"CE\", \"8+ dias\", 3, 113, 113, 111, 169},",
+                "{\"Nordeste\", \"CE\", \"No prazo\", 0, 1103, 0, 1099, 4666},",
+                "{\"Centro-Oeste\", \"DF\", \"1–2 dias\", 1, 29, 29, 29, 100},",
+                "{\"Centro-Oeste\", \"DF\", \"3–7 dias\", 2, 47, 47, 47, 70},",
+                "{\"Centro-Oeste\", \"DF\", \"8+ dias\", 3, 42, 42, 42, 63},",
+                "{\"Centro-Oeste\", \"DF\", \"No prazo\", 0, 1962, 0, 1952, 8319},",
+                "{\"Sudeste\", \"ES\", \"1–2 dias\", 1, 42, 42, 41, 151},",
+                "{\"Sudeste\", \"ES\", \"3–7 dias\", 2, 84, 84, 80, 190},",
+                "{\"Sudeste\", \"ES\", \"8+ dias\", 3, 88, 88, 84, 174},",
+                "{\"Sudeste\", \"ES\", \"No prazo\", 0, 1781, 0, 1764, 7516},",
+                "{\"Centro-Oeste\", \"GO\", \"1–2 dias\", 1, 29, 29, 29, 98},",
+                "{\"Centro-Oeste\", \"GO\", \"3–7 dias\", 2, 44, 44, 42, 85},",
+                "{\"Centro-Oeste\", \"GO\", \"8+ dias\", 3, 55, 55, 53, 90},",
+                "{\"Centro-Oeste\", \"GO\", \"No prazo\", 0, 1829, 0, 1822, 7717},",
+                "{\"Nordeste\", \"MA\", \"1–2 dias\", 1, 25, 25, 24, 76},",
+                "{\"Nordeste\", \"MA\", \"3–7 dias\", 2, 37, 37, 36, 86},",
+                "{\"Nordeste\", \"MA\", \"8+ dias\", 3, 63, 63, 62, 104},",
+                "{\"Nordeste\", \"MA\", \"No prazo\", 0, 592, 0, 590, 2463},",
+                "{\"Sudeste\", \"MG\", \"1–2 dias\", 1, 137, 137, 134, 469},",
+                "{\"Sudeste\", \"MG\", \"3–7 dias\", 2, 199, 199, 195, 417},",
+                "{\"Sudeste\", \"MG\", \"8+ dias\", 3, 183, 183, 176, 306},",
+                "{\"Sudeste\", \"MG\", \"No prazo\", 0, 10835, 0, 10780, 46118},",
+                "{\"Centro-Oeste\", \"MS\", \"1–2 dias\", 1, 19, 19, 19, 69},",
+                "{\"Centro-Oeste\", \"MS\", \"3–7 dias\", 2, 22, 22, 22, 46},",
+                "{\"Centro-Oeste\", \"MS\", \"8+ dias\", 3, 27, 27, 27, 41},",
+                "{\"Centro-Oeste\", \"MS\", \"No prazo\", 0, 633, 0, 631, 2753},",
+                "{\"Centro-Oeste\", \"MT\", \"1–2 dias\", 1, 12, 12, 12, 47},",
+                "{\"Centro-Oeste\", \"MT\", \"3–7 dias\", 2, 12, 12, 11, 18},",
+                "{\"Centro-Oeste\", \"MT\", \"8+ dias\", 3, 29, 29, 28, 61},",
+                "{\"Centro-Oeste\", \"MT\", \"No prazo\", 0, 833, 0, 828, 3518},",
+                "{\"Norte\", \"PA\", \"1–2 dias\", 1, 10, 10, 10, 37},",
+                "{\"Norte\", \"PA\", \"3–7 dias\", 2, 37, 37, 34, 76},",
+                "{\"Norte\", \"PA\", \"8+ dias\", 3, 59, 59, 56, 79},",
+                "{\"Norte\", \"PA\", \"No prazo\", 0, 840, 0, 833, 3460},",
+                "{\"Nordeste\", \"PB\", \"1–2 dias\", 1, 9, 9, 9, 37},",
+                "{\"Nordeste\", \"PB\", \"3–7 dias\", 2, 24, 24, 23, 51},",
+                "{\"Nordeste\", \"PB\", \"8+ dias\", 3, 21, 21, 20, 35},",
+                "{\"Nordeste\", \"PB\", \"No prazo\", 0, 463, 0, 460, 1964},",
+                "{\"Nordeste\", \"PE\", \"1–2 dias\", 1, 24, 24, 24, 71},",
+                "{\"Nordeste\", \"PE\", \"3–7 dias\", 2, 43, 43, 43, 105},",
+                "{\"Nordeste\", \"PE\", \"8+ dias\", 3, 86, 86, 82, 127},",
+                "{\"Nordeste\", \"PE\", \"No prazo\", 0, 1440, 0, 1430, 6144},",
+                "{\"Nordeste\", \"PI\", \"1–2 dias\", 1, 13, 13, 13, 34},",
+                "{\"Nordeste\", \"PI\", \"3–7 dias\", 2, 25, 25, 24, 67},",
+                "{\"Nordeste\", \"PI\", \"8+ dias\", 3, 28, 28, 28, 46},",
+                "{\"Nordeste\", \"PI\", \"No prazo\", 0, 410, 0, 406, 1734},",
+                "{\"Sul\", \"PR\", \"1–2 dias\", 1, 54, 54, 54, 195},",
+                "{\"Sul\", \"PR\", \"3–7 dias\", 2, 73, 73, 70, 183},",
+                "{\"Sul\", \"PR\", \"8+ dias\", 3, 72, 72, 70, 141},",
+                "{\"Sul\", \"PR\", \"No prazo\", 0, 4724, 0, 4706, 20256},",
+                "{\"Sudeste\", \"RJ\", \"1–2 dias\", 1, 217, 217, 216, 710},",
+                "{\"Sudeste\", \"RJ\", \"3–7 dias\", 2, 407, 407, 395, 790},",
+                "{\"Sudeste\", \"RJ\", \"8+ dias\", 3, 871, 871, 845, 1287},",
+                "{\"Sudeste\", \"RJ\", \"No prazo\", 0, 10855, 0, 10755, 45635},",
+                "{\"Nordeste\", \"RN\", \"1–2 dias\", 1, 6, 6, 6, 17},",
+                "{\"Nordeste\", \"RN\", \"3–7 dias\", 2, 15, 15, 14, 27},",
+                "{\"Nordeste\", \"RN\", \"8+ dias\", 3, 23, 23, 23, 32},",
+                "{\"Nordeste\", \"RN\", \"No prazo\", 0, 430, 0, 428, 1879},",
+                "{\"Norte\", \"RO\", \"1–2 dias\", 1, 2, 2, 2, 9},",
+                "{\"Norte\", \"RO\", \"3–7 dias\", 2, 3, 3, 3, 5},",
+                "{\"Norte\", \"RO\", \"8+ dias\", 3, 2, 2, 2, 4},",
+                "{\"Norte\", \"RO\", \"No prazo\", 0, 236, 0, 235, 990},",
+                "{\"Norte\", \"RR\", \"3–7 dias\", 2, 2, 2, 2, 2},",
+                "{\"Norte\", \"RR\", \"8+ dias\", 3, 3, 3, 3, 7},",
+                "{\"Norte\", \"RR\", \"No prazo\", 0, 36, 0, 36, 151},",
+                "{\"Sul\", \"RS\", \"1–2 dias\", 1, 58, 58, 58, 198},",
+                "{\"Sul\", \"RS\", \"3–7 dias\", 2, 107, 107, 107, 242},",
+                "{\"Sul\", \"RS\", \"8+ dias\", 3, 160, 160, 156, 268},",
+                "{\"Sul\", \"RS\", \"No prazo\", 0, 5019, 0, 5005, 21580},",
+                "{\"Sul\", \"SC\", \"1–2 dias\", 1, 66, 66, 66, 229},",
+                "{\"Sul\", \"SC\", \"3–7 dias\", 2, 113, 113, 111, 257},",
+                "{\"Sul\", \"SC\", \"8+ dias\", 3, 112, 112, 107, 182},",
+                "{\"Sul\", \"SC\", \"No prazo\", 0, 3255, 0, 3235, 13878},",
+                "{\"Nordeste\", \"SE\", \"1–2 dias\", 1, 7, 7, 7, 18},",
+                "{\"Nordeste\", \"SE\", \"3–7 dias\", 2, 13, 13, 12, 23},",
+                "{\"Nordeste\", \"SE\", \"8+ dias\", 3, 31, 31, 31, 56},",
+                "{\"Nordeste\", \"SE\", \"No prazo\", 0, 284, 0, 284, 1208},",
+                "{\"Sudeste\", \"SP\", \"1–2 dias\", 1, 506, 506, 499, 1809},",
+                "{\"Sudeste\", \"SP\", \"3–7 dias\", 2, 759, 759, 745, 1744},",
+                "{\"Sudeste\", \"SP\", \"8+ dias\", 3, 555, 555, 542, 996},",
+                "{\"Sudeste\", \"SP\", \"No prazo\", 0, 38674, 0, 38480, 166412},",
+                "{\"Norte\", \"TO\", \"1–2 dias\", 1, 6, 6, 6, 25},",
+                "{\"Norte\", \"TO\", \"3–7 dias\", 2, 14, 14, 14, 39},",
+                "{\"Norte\", \"TO\", \"8+ dias\", 3, 7, 7, 7, 12},",
+                "{\"Norte\", \"TO\", \"No prazo\", 0, 247, 0, 246, 1058}})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Nota média",
+            "expression": "DIVIDE(SUM(Logistica[Pontos]), SUM(Logistica[Avaliados]))",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Atrasos",
+            "expression": "SUM(Logistica[Atrasadas])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Taxa de atraso",
+            "expression": "DIVIDE([Atrasos], SUM(Logistica[Entregas]))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Pedidos avaliados",
+            "expression": "SUM(Logistica[Avaliados])",
+            "formatString": "#,##0"
+          }
+        ]
+      }
+    ]
+  }
+}

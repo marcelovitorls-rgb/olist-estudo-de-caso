@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "1cc69524ede15dbcb5ea",
+  "position": {
+    "x": 916,
+    "y": 18,
+    "z": 0,
+    "width": 340,
+    "height": 122
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Carteira"
+                    }
+                  },
+                  "Property": "Recencia"
+                }
+              },
+              "queryRef": "Carteira.Recencia",
+              "nativeQueryRef": "Recencia"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Recencia'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "f1f3a59e478f5a038d05",
+  "position": {
+    "x": 762,
+    "y": 158,
+    "z": 0,
+    "width": 494,
+    "height": 530
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Carteira"
+                    }
+                  },
+                  "Property": "Segmento"
+                }
+              },
+              "queryRef": "Carteira.Segmento",
+              "nativeQueryRef": "Segmento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Carteira"
+                    }
+                  },
+                  "Property": "Clientes únicos"
+                }
+              },
+              "queryRef": "Carteira.Clientes únicos",
+              "nativeQueryRef": "Clientes únicos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Carteira"
+                    }
+                  },
+                  "Property": "Valor pago"
+                }
+              },
+              "queryRef": "Carteira.Valor pago",
+              "nativeQueryRef": "Valor pago"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Composição da carteira'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "40d03aede79d5572b812",
+  "position": {
+    "x": 319,
+    "y": 18,
+    "z": 0,
+    "width": 275,
+    "height": 122
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Logistica"
+                    }
+                  },
+                  "Property": "Taxa de atraso"
+                }
+              },
+              "queryRef": "Logistica.Taxa de atraso",
+              "nativeQueryRef": "Taxa de atraso"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Taxa de atraso'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

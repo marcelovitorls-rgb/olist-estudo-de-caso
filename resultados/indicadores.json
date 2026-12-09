@@ -1,0 +1,929 @@
+{
+  "audit": {
+    "pedidos": 99441,
+    "entregues": 96478,
+    "pedidos_rfm": 96477,
+    "clientes": 93357,
+    "centavos": 1542246177,
+    "recompra": 2801,
+    "inativos": 83998,
+    "pagamento_ausente": 1,
+    "entregues_sem_nota": 646,
+    "entregues_sem_prazo": 8,
+    "notas_invalidas": 0,
+    "multiplos_pagamentos": 2961,
+    "multiplas_avaliacoes": 547,
+    "geoloc_duplicadas": 261831,
+    "inicio": "2016-09-15",
+    "ultima_compra_entregue": "2018-08-29",
+    "corte": "2018-10-17"
+  },
+  "carteira": [
+    {
+      "segmento": "Campeões",
+      "inativo": 0,
+      "clientes": 246,
+      "pedidos": 543,
+      "centavos": 9114746,
+      "recorrentes": 246
+    },
+    {
+      "segmento": "Campeões",
+      "inativo": 1,
+      "clientes": 737,
+      "pedidos": 1602,
+      "centavos": 27542738,
+      "recorrentes": 737
+    },
+    {
+      "segmento": "Em desenvolvimento",
+      "inativo": 0,
+      "clientes": 9060,
+      "pedidos": 9060,
+      "centavos": 144238228,
+      "recorrentes": 0
+    },
+    {
+      "segmento": "Em desenvolvimento",
+      "inativo": 1,
+      "clientes": 45105,
+      "pedidos": 45105,
+      "centavos": 722728638,
+      "recorrentes": 0
+    },
+    {
+      "segmento": "Em risco",
+      "inativo": 1,
+      "clientes": 14799,
+      "pedidos": 15877,
+      "centavos": 454065581,
+      "recorrentes": 997
+    },
+    {
+      "segmento": "Hibernando",
+      "inativo": 1,
+      "clientes": 22589,
+      "pedidos": 22589,
+      "centavos": 164236401,
+      "recorrentes": 0
+    },
+    {
+      "segmento": "Leais",
+      "inativo": 0,
+      "clientes": 53,
+      "pedidos": 109,
+      "centavos": 518890,
+      "recorrentes": 53
+    },
+    {
+      "segmento": "Leais",
+      "inativo": 1,
+      "clientes": 768,
+      "pedidos": 1592,
+      "centavos": 19800955,
+      "recorrentes": 768
+    }
+  ],
+  "entregas": [
+    {
+      "uf": "AC",
+      "faixa": "1–2 dias",
+      "pedidos": 1,
+      "avaliados": 1,
+      "pontos": 3,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AC",
+      "faixa": "8+ dias",
+      "pedidos": 2,
+      "avaliados": 2,
+      "pontos": 2,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AC",
+      "faixa": "No prazo",
+      "pedidos": 77,
+      "avaliados": 77,
+      "pontos": 322,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AL",
+      "faixa": "1–2 dias",
+      "pedidos": 8,
+      "avaliados": 8,
+      "pontos": 28,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "AL",
+      "faixa": "3–7 dias",
+      "pedidos": 37,
+      "avaliados": 35,
+      "pontos": 71,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "AL",
+      "faixa": "8+ dias",
+      "pedidos": 40,
+      "avaliados": 39,
+      "pontos": 76,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "AL",
+      "faixa": "No prazo",
+      "pedidos": 312,
+      "avaliados": 312,
+      "pontos": 1341,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "AM",
+      "faixa": "1–2 dias",
+      "pedidos": 1,
+      "avaliados": 1,
+      "pontos": 1,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AM",
+      "faixa": "3–7 dias",
+      "pedidos": 1,
+      "avaliados": 1,
+      "pontos": 5,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AM",
+      "faixa": "8+ dias",
+      "pedidos": 2,
+      "avaliados": 2,
+      "pontos": 2,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AM",
+      "faixa": "No prazo",
+      "pedidos": 141,
+      "avaliados": 140,
+      "pontos": 603,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AP",
+      "faixa": "1–2 dias",
+      "pedidos": 1,
+      "avaliados": 1,
+      "pontos": 4,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AP",
+      "faixa": "8+ dias",
+      "pedidos": 1,
+      "avaliados": 1,
+      "pontos": 5,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "AP",
+      "faixa": "No prazo",
+      "pedidos": 65,
+      "avaliados": 64,
+      "pontos": 271,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "BA",
+      "faixa": "1–2 dias",
+      "pedidos": 63,
+      "avaliados": 62,
+      "pontos": 230,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "BA",
+      "faixa": "3–7 dias",
+      "pedidos": 146,
+      "avaliados": 140,
+      "pontos": 321,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "BA",
+      "faixa": "8+ dias",
+      "pedidos": 187,
+      "avaliados": 182,
+      "pontos": 352,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "BA",
+      "faixa": "No prazo",
+      "pedidos": 2860,
+      "avaliados": 2845,
+      "pontos": 11789,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "CE",
+      "faixa": "1–2 dias",
+      "pedidos": 25,
+      "avaliados": 25,
+      "pontos": 99,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "CE",
+      "faixa": "3–7 dias",
+      "pedidos": 38,
+      "avaliados": 38,
+      "pontos": 87,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "CE",
+      "faixa": "8+ dias",
+      "pedidos": 113,
+      "avaliados": 111,
+      "pontos": 169,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "CE",
+      "faixa": "No prazo",
+      "pedidos": 1103,
+      "avaliados": 1099,
+      "pontos": 4666,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "DF",
+      "faixa": "1–2 dias",
+      "pedidos": 29,
+      "avaliados": 29,
+      "pontos": 100,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "DF",
+      "faixa": "3–7 dias",
+      "pedidos": 47,
+      "avaliados": 47,
+      "pontos": 70,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "DF",
+      "faixa": "8+ dias",
+      "pedidos": 42,
+      "avaliados": 42,
+      "pontos": 63,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "DF",
+      "faixa": "No prazo",
+      "pedidos": 1962,
+      "avaliados": 1952,
+      "pontos": 8319,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "ES",
+      "faixa": "1–2 dias",
+      "pedidos": 42,
+      "avaliados": 41,
+      "pontos": 151,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "ES",
+      "faixa": "3–7 dias",
+      "pedidos": 84,
+      "avaliados": 80,
+      "pontos": 190,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "ES",
+      "faixa": "8+ dias",
+      "pedidos": 88,
+      "avaliados": 84,
+      "pontos": 174,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "ES",
+      "faixa": "No prazo",
+      "pedidos": 1781,
+      "avaliados": 1764,
+      "pontos": 7516,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "GO",
+      "faixa": "1–2 dias",
+      "pedidos": 29,
+      "avaliados": 29,
+      "pontos": 98,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "GO",
+      "faixa": "3–7 dias",
+      "pedidos": 44,
+      "avaliados": 42,
+      "pontos": 85,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "GO",
+      "faixa": "8+ dias",
+      "pedidos": 55,
+      "avaliados": 53,
+      "pontos": 90,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "GO",
+      "faixa": "No prazo",
+      "pedidos": 1829,
+      "avaliados": 1822,
+      "pontos": 7717,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MA",
+      "faixa": "1–2 dias",
+      "pedidos": 25,
+      "avaliados": 24,
+      "pontos": 76,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "MA",
+      "faixa": "3–7 dias",
+      "pedidos": 37,
+      "avaliados": 36,
+      "pontos": 86,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "MA",
+      "faixa": "8+ dias",
+      "pedidos": 63,
+      "avaliados": 62,
+      "pontos": 104,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "MA",
+      "faixa": "No prazo",
+      "pedidos": 592,
+      "avaliados": 590,
+      "pontos": 2463,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "MG",
+      "faixa": "1–2 dias",
+      "pedidos": 137,
+      "avaliados": 134,
+      "pontos": 469,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "MG",
+      "faixa": "3–7 dias",
+      "pedidos": 199,
+      "avaliados": 195,
+      "pontos": 417,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "MG",
+      "faixa": "8+ dias",
+      "pedidos": 183,
+      "avaliados": 176,
+      "pontos": 306,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "MG",
+      "faixa": "No prazo",
+      "pedidos": 10835,
+      "avaliados": 10780,
+      "pontos": 46118,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "MS",
+      "faixa": "1–2 dias",
+      "pedidos": 19,
+      "avaliados": 19,
+      "pontos": 69,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MS",
+      "faixa": "3–7 dias",
+      "pedidos": 22,
+      "avaliados": 22,
+      "pontos": 46,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MS",
+      "faixa": "8+ dias",
+      "pedidos": 27,
+      "avaliados": 27,
+      "pontos": 41,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MS",
+      "faixa": "No prazo",
+      "pedidos": 633,
+      "avaliados": 631,
+      "pontos": 2753,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MT",
+      "faixa": "1–2 dias",
+      "pedidos": 12,
+      "avaliados": 12,
+      "pontos": 47,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MT",
+      "faixa": "3–7 dias",
+      "pedidos": 12,
+      "avaliados": 11,
+      "pontos": 18,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MT",
+      "faixa": "8+ dias",
+      "pedidos": 29,
+      "avaliados": 28,
+      "pontos": 61,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "MT",
+      "faixa": "No prazo",
+      "pedidos": 833,
+      "avaliados": 828,
+      "pontos": 3518,
+      "regiao": "Centro-Oeste"
+    },
+    {
+      "uf": "PA",
+      "faixa": "1–2 dias",
+      "pedidos": 10,
+      "avaliados": 10,
+      "pontos": 37,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "PA",
+      "faixa": "3–7 dias",
+      "pedidos": 37,
+      "avaliados": 34,
+      "pontos": 76,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "PA",
+      "faixa": "8+ dias",
+      "pedidos": 59,
+      "avaliados": 56,
+      "pontos": 79,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "PA",
+      "faixa": "No prazo",
+      "pedidos": 840,
+      "avaliados": 833,
+      "pontos": 3460,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "PB",
+      "faixa": "1–2 dias",
+      "pedidos": 9,
+      "avaliados": 9,
+      "pontos": 37,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PB",
+      "faixa": "3–7 dias",
+      "pedidos": 24,
+      "avaliados": 23,
+      "pontos": 51,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PB",
+      "faixa": "8+ dias",
+      "pedidos": 21,
+      "avaliados": 20,
+      "pontos": 35,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PB",
+      "faixa": "No prazo",
+      "pedidos": 463,
+      "avaliados": 460,
+      "pontos": 1964,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PE",
+      "faixa": "1–2 dias",
+      "pedidos": 24,
+      "avaliados": 24,
+      "pontos": 71,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PE",
+      "faixa": "3–7 dias",
+      "pedidos": 43,
+      "avaliados": 43,
+      "pontos": 105,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PE",
+      "faixa": "8+ dias",
+      "pedidos": 86,
+      "avaliados": 82,
+      "pontos": 127,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PE",
+      "faixa": "No prazo",
+      "pedidos": 1440,
+      "avaliados": 1430,
+      "pontos": 6144,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PI",
+      "faixa": "1–2 dias",
+      "pedidos": 13,
+      "avaliados": 13,
+      "pontos": 34,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PI",
+      "faixa": "3–7 dias",
+      "pedidos": 25,
+      "avaliados": 24,
+      "pontos": 67,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PI",
+      "faixa": "8+ dias",
+      "pedidos": 28,
+      "avaliados": 28,
+      "pontos": 46,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PI",
+      "faixa": "No prazo",
+      "pedidos": 410,
+      "avaliados": 406,
+      "pontos": 1734,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "PR",
+      "faixa": "1–2 dias",
+      "pedidos": 54,
+      "avaliados": 54,
+      "pontos": 195,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "PR",
+      "faixa": "3–7 dias",
+      "pedidos": 73,
+      "avaliados": 70,
+      "pontos": 183,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "PR",
+      "faixa": "8+ dias",
+      "pedidos": 72,
+      "avaliados": 70,
+      "pontos": 141,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "PR",
+      "faixa": "No prazo",
+      "pedidos": 4724,
+      "avaliados": 4706,
+      "pontos": 20256,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "RJ",
+      "faixa": "1–2 dias",
+      "pedidos": 217,
+      "avaliados": 216,
+      "pontos": 710,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "RJ",
+      "faixa": "3–7 dias",
+      "pedidos": 407,
+      "avaliados": 395,
+      "pontos": 790,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "RJ",
+      "faixa": "8+ dias",
+      "pedidos": 871,
+      "avaliados": 845,
+      "pontos": 1287,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "RJ",
+      "faixa": "No prazo",
+      "pedidos": 10855,
+      "avaliados": 10755,
+      "pontos": 45635,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "RN",
+      "faixa": "1–2 dias",
+      "pedidos": 6,
+      "avaliados": 6,
+      "pontos": 17,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "RN",
+      "faixa": "3–7 dias",
+      "pedidos": 15,
+      "avaliados": 14,
+      "pontos": 27,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "RN",
+      "faixa": "8+ dias",
+      "pedidos": 23,
+      "avaliados": 23,
+      "pontos": 32,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "RN",
+      "faixa": "No prazo",
+      "pedidos": 430,
+      "avaliados": 428,
+      "pontos": 1879,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "RO",
+      "faixa": "1–2 dias",
+      "pedidos": 2,
+      "avaliados": 2,
+      "pontos": 9,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RO",
+      "faixa": "3–7 dias",
+      "pedidos": 3,
+      "avaliados": 3,
+      "pontos": 5,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RO",
+      "faixa": "8+ dias",
+      "pedidos": 2,
+      "avaliados": 2,
+      "pontos": 4,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RO",
+      "faixa": "No prazo",
+      "pedidos": 236,
+      "avaliados": 235,
+      "pontos": 990,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RR",
+      "faixa": "3–7 dias",
+      "pedidos": 2,
+      "avaliados": 2,
+      "pontos": 2,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RR",
+      "faixa": "8+ dias",
+      "pedidos": 3,
+      "avaliados": 3,
+      "pontos": 7,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RR",
+      "faixa": "No prazo",
+      "pedidos": 36,
+      "avaliados": 36,
+      "pontos": 151,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "RS",
+      "faixa": "1–2 dias",
+      "pedidos": 58,
+      "avaliados": 58,
+      "pontos": 198,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "RS",
+      "faixa": "3–7 dias",
+      "pedidos": 107,
+      "avaliados": 107,
+      "pontos": 242,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "RS",
+      "faixa": "8+ dias",
+      "pedidos": 160,
+      "avaliados": 156,
+      "pontos": 268,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "RS",
+      "faixa": "No prazo",
+      "pedidos": 5019,
+      "avaliados": 5005,
+      "pontos": 21580,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "SC",
+      "faixa": "1–2 dias",
+      "pedidos": 66,
+      "avaliados": 66,
+      "pontos": 229,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "SC",
+      "faixa": "3–7 dias",
+      "pedidos": 113,
+      "avaliados": 111,
+      "pontos": 257,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "SC",
+      "faixa": "8+ dias",
+      "pedidos": 112,
+      "avaliados": 107,
+      "pontos": 182,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "SC",
+      "faixa": "No prazo",
+      "pedidos": 3255,
+      "avaliados": 3235,
+      "pontos": 13878,
+      "regiao": "Sul"
+    },
+    {
+      "uf": "SE",
+      "faixa": "1–2 dias",
+      "pedidos": 7,
+      "avaliados": 7,
+      "pontos": 18,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "SE",
+      "faixa": "3–7 dias",
+      "pedidos": 13,
+      "avaliados": 12,
+      "pontos": 23,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "SE",
+      "faixa": "8+ dias",
+      "pedidos": 31,
+      "avaliados": 31,
+      "pontos": 56,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "SE",
+      "faixa": "No prazo",
+      "pedidos": 284,
+      "avaliados": 284,
+      "pontos": 1208,
+      "regiao": "Nordeste"
+    },
+    {
+      "uf": "SP",
+      "faixa": "1–2 dias",
+      "pedidos": 506,
+      "avaliados": 499,
+      "pontos": 1809,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "SP",
+      "faixa": "3–7 dias",
+      "pedidos": 759,
+      "avaliados": 745,
+      "pontos": 1744,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "SP",
+      "faixa": "8+ dias",
+      "pedidos": 555,
+      "avaliados": 542,
+      "pontos": 996,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "SP",
+      "faixa": "No prazo",
+      "pedidos": 38674,
+      "avaliados": 38480,
+      "pontos": 166412,
+      "regiao": "Sudeste"
+    },
+    {
+      "uf": "TO",
+      "faixa": "1–2 dias",
+      "pedidos": 6,
+      "avaliados": 6,
+      "pontos": 25,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "TO",
+      "faixa": "3–7 dias",
+      "pedidos": 14,
+      "avaliados": 14,
+      "pontos": 39,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "TO",
+      "faixa": "8+ dias",
+      "pedidos": 7,
+      "avaliados": 7,
+      "pontos": 12,
+      "regiao": "Norte"
+    },
+    {
+      "uf": "TO",
+      "faixa": "No prazo",
+      "pedidos": 247,
+      "avaliados": 246,
+      "pontos": 1058,
+      "regiao": "Norte"
+    }
+  ]
+}

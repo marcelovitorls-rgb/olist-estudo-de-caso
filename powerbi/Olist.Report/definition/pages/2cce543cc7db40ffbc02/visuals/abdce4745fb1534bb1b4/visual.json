@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "abdce4745fb1534bb1b4",
+  "position": {
+    "x": 916,
+    "y": 18,
+    "z": 0,
+    "width": 340,
+    "height": 122
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Logistica"
+                    }
+                  },
+                  "Property": "Regiao"
+                }
+              },
+              "queryRef": "Logistica.Regiao",
+              "nativeQueryRef": "Regiao"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Regiao'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

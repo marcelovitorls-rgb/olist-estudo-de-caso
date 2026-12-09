@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "59e294177571551b9c1c",
+  "position": {
+    "x": 614,
+    "y": 18,
+    "z": 0,
+    "width": 275,
+    "height": 122
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Logistica"
+                    }
+                  },
+                  "Property": "Pedidos avaliados"
+                }
+              },
+              "queryRef": "Logistica.Pedidos avaliados",
+              "nativeQueryRef": "Pedidos avaliados"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pedidos avaliados'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

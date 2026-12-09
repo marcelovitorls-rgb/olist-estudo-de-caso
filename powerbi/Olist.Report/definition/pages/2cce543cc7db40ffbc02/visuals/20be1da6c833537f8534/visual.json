@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "20be1da6c833537f8534",
+  "position": {
+    "x": 24,
+    "y": 18,
+    "z": 0,
+    "width": 275,
+    "height": 122
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Logistica"
+                    }
+                  },
+                  "Property": "Atrasos"
+                }
+              },
+              "queryRef": "Logistica.Atrasos",
+              "nativeQueryRef": "Atrasos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Atrasos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
